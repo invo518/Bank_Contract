@@ -1,6 +1,6 @@
-import {baseContract} from "./base_contract";
+import {BaseContract} from "./base_contract";
 
-export class DepositContract extends baseContract {
+export class DepositContract extends BaseContract {
     amount: number;
     interestRate: number;
 
@@ -10,6 +10,6 @@ export class DepositContract extends baseContract {
         this.interestRate = interestRate;
     }
     calculateInterest():number{
-     return this.amount +(this.amount * this.interestRate) ;
+     return (this.amount * this.interestRate) ;
     }
 }

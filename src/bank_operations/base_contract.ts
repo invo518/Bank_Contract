@@ -1,17 +1,17 @@
-export class baseContract {
+export class BaseContract {
     contractId:string
-    name:string
+    clientName:string
     isActive:boolean
 
-    constructor (contractId:string, name:string, isActive:boolean) {
+    constructor (contractId:string, clientName:string, isActive:boolean) {
     this.contractId = contractId
-    this.name = name
+    this.clientName = clientName
     this.isActive = isActive
 }
- activate ():boolean {
-    return this.isActive = true
+ activate ():void {
+    this.isActive = true
  }
-deactivate():boolean {
-    return this.isActive = false
+deactivate():void {
+    this.isActive = false
 }
 }

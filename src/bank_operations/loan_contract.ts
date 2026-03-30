@@ -1,6 +1,6 @@
-import {baseContract} from "./base_contract";
+import {BaseContract} from "./base_contract";
 
-export class loanContract extends baseContract {
+export class LoanContract extends BaseContract {
     loanAmount: number;
     monthlyPayment: number;
     loanTermMonths: number
@@ -12,6 +12,6 @@ export class loanContract extends baseContract {
         this.loanTermMonths = loanTermMonths;
     }
     calculateTotalPayment(): number {
-        return this.monthlyPayment * this.loanTermMonths;
+        return (this.monthlyPayment * this.loanTermMonths);
     }
 }

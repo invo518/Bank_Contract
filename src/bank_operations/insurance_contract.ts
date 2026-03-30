@@ -1,5 +1,5 @@
-import {baseContract} from "./base_contract";
-export class InsuranceContract extends baseContract {
+import {BaseContract} from "./base_contract";
+export class InsuranceContract extends BaseContract {
     insuranceType:string;
     premium:number;
     termYears:number;
@@ -12,7 +12,7 @@ export class InsuranceContract extends baseContract {
 
     }
     calculateTotalPremium(){
-        return this.premium*this.termYears;
+        return (this.premium*this.termYears);
 
 }
 
